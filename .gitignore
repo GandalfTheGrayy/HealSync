@@ -1,0 +1,22 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# React Native Android/iOS build artifacts
+/health/android/app/build/
+/health/android/.gradle/
+/health/android/local.properties
+/health/ios/Pods/
+/health/ios/build/
+.metro-health-check*
+*.jsbundle
+
+# Environment secrets
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.iml
